@@ -22,8 +22,8 @@
 
 
 ### 🧃 상품
-- [상품 도메인 문제 및 해결과정] 
-(https://github.com/goorm-space/MUNOVA/wiki/%EC%83%81%ED%92%88%EB%8F%84%EB%A9%94%EC%9D%B8-%EB%AC%B8%EC%A0%9C-%EB%B0%8F-%ED%95%B4%EA%B2%B0%EA%B3%BC%EC%A0%95))
+- [상품 도메인 문제 및 해결과정(1)] 
+(https://github.com/goorm-space/MUNOVA/wiki/%EC%83%81%ED%92%88%EB%8F%84%EB%A9%94%EC%9D%B8-%EB%AC%B8%EC%A0%9C-%EB%B0%8F-%ED%95%B4%EA%B2%B0%EA%B3%BC%EC%A0%95)(1))
 
 
 ### 💰 주문/결제
