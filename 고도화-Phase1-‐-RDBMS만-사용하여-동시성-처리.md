@@ -4,7 +4,8 @@
 2. 쿠폰의 지급 수량은 당일 정해진 양을 초과해서는 안된다.
 3. 쿠폰은 1인당 1장만 지급한다.
 
-### Coupon
+# Entity
+## Coupon
 
 - 유저가 발급받은 쿠폰 Entity
 
@@ -33,7 +34,7 @@ public class Coupon extends BaseEntity {
 }
 ```
 
-### CouponDetail
+## CouponDetail
 
 - 관리자가 등록한 '선착순 쿠폰' Entity
 
@@ -94,8 +95,7 @@ public class DiscountPolicy {
 }
 ```
 
-## 구현부
-
+# 쿠폰 발급 동시성
 - 멀티스레드 환경을 전혀 고려하지 않은 쿠폰 발급 코드의 예시이다.
 
 ```java
