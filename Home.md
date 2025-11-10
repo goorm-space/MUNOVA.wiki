@@ -7,7 +7,7 @@
 
 
 ### 💵 쿠폰
-- [현재 코드의 동시성 문제](https://github.com/goorm-space/MUNOVA/wiki/%EA%B3%A0%EB%8F%84%ED%99%94%EC%A0%84-%ED%98%84%EC%9E%AC-%EC%BD%94%EB%93%9C%EC%9D%98-%EB%8F%99%EC%8B%9C%EC%84%B1-%EB%AC%B8%EC%A0%9C)
+- [현재 코드의 동시성 문제](https://github.com/goorm-space/MUNOVA/wiki/%ED%98%84%EC%9E%AC-%EC%BD%94%EB%93%9C%EC%9D%98-%EB%8F%99%EC%8B%9C%EC%84%B1-%EB%AC%B8%EC%A0%9C)
 
 
 ### ⏰ 알림
