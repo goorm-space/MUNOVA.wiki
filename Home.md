@@ -5,12 +5,9 @@
 ## 🔥 개선사항
 - 각 도메인별 트러블슈팅 공유
 
-### 🧑‍🤝‍🧑 유저
-- 페이지 만들고 링크걸기
-
 
 ### 💵 쿠폰
-- 페이지 만들고 링크걸기
+- [고도화 Phase1 ‐ RDBMS만 사용하여 동시성 처리](https://github.com/goorm-space/MUNOVA/wiki/%EA%B3%A0%EB%8F%84%ED%99%94-Phase1-%E2%80%90-RDBMS%EB%A7%8C-%EC%82%AC%EC%9A%A9%ED%95%98%EC%97%AC-%EB%8F%99%EC%8B%9C%EC%84%B1-%EC%B2%98%EB%A6%AC)
 
 
 ### ⏰ 알림
