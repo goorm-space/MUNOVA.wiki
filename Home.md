@@ -23,7 +23,7 @@
 
 
 ### 💰 주문/결제
-- [테스트 코드 작성 관련 고민](https://github.com/goorm-space/MUNOVA/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%BD%94%EB%93%9C-%EC%9E%91%EC%84%B1%EC%97%90-%EB%8C%80%ED%95%9C-%EA%B3%A0%EB%AF%BC)
+- [테스트 코드 작성에 대한 고민](https://github.com/goorm-space/MUNOVA/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%BD%94%EB%93%9C-%EC%9E%91%EC%84%B1%EC%97%90-%EB%8C%80%ED%95%9C-%EA%B3%A0%EB%AF%BC)
 
 
 ### 👍 추천 및 로깅
